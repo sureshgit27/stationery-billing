@@ -1,0 +1,89 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend
+node_modules/
+dist/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Controlled V1 publication
+/*
+!/.gitignore
+!/README.md
+!/backend/
+/backend/*
+!/backend/app/
+!/backend/tests/
+!/backend/requirements.txt
+!/backend/requirements-*.txt
+!/frontend-v1/
+/frontend-v1/*
+!/frontend-v1/src/
+!/frontend-v1/tests/
+!/frontend-v1/index.html
+!/frontend-v1/package.json
+!/frontend-v1/package-lock.json
+!/frontend-v1/vite.config.js
+!/frontend-v1/README.md
+!/deployment-local/
+/deployment-local/*
+!/deployment-local/Prepare-Release.ps1
+!/deployment-local/Start-Release.ps1
+!/deployment-local/release_runtime.py
+!/deployment-local/test_release_runtime.py
+!/deployment-local/README.md
+
+# Sensitive data and generated artifacts
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.dpapi
+*.sql
+*.dump
+*.db
+*.sqlite*
+*.bak
+*.log
+*.zip
+*.7z
+*.tar
+*.gz
+backups/
+node_modules/
+dist/
+build-*/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Reviewed V1 repository documentation and schema only
+!/backend/.env.example
+!/backend/run_offline_regression.py
+!/database/
+/database/*
+!/database/schema-v1.sql

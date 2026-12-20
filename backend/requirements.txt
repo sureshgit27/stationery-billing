@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+mysql-connector-python
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+httpx2
